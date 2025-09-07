@@ -53,3 +53,90 @@ $ git add .
 
 User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (master)
 $ git commit -m "Initial Commit"
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (master)
+$ git checkout Azumbrado_B1
+Switched to branch 'Azumbrado_B1'
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B1)
+$ git status
+On branch Azumbrado_B1
+nothing to commit, working tree clean
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B1)
+$ git merge master
+Updating 39a48a4..af6d6a1
+Fast-forward
+ Background.txt |  1 +
+ Education.txt  |  4 ++++
+ Profile.txt    |  7 +++++++
+ Readme.txt     | 55 +++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ Test.py        |  3 +++
+ 5 files changed, 70 insertions(+)
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B1)
+$ git add Profile.txt
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B1)
+$ git add Readme.txt
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B1)
+$ git commit -m "New insertion in this file"
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B1)
+$ git checkout Azumbrado_B2
+Switched to branch 'Azumbrado_B2'
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B2)
+$ git merge master
+Updating 39a48a4..af6d6a1
+Fast-forward
+ Background.txt |  1 +
+ Education.txt  |  4 ++++
+ Profile.txt    |  7 +++++++
+ Readme.txt     | 55 +++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ Test.py        |  3 +++
+ 5 files changed, 70 insertions(+)
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B2)
+$ git checkout Azumbrado_B1 -- Readme.txt
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B2)
+$ git add Education.txt
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B2)
+$ git add Readme.txt
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B2)
+$ git commit -m "New insertion in this file"
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B2)
+$ git checkout Azumbrado_B3
+Switched to branch 'Azumbrado_B3'
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B3)
+$ git merge master
+Updating 39a48a4..af6d6a1
+Fast-forward
+ Background.txt |  1 +
+ Education.txt  |  4 ++++
+ Profile.txt    |  7 +++++++
+ Readme.txt     | 55 +++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ Test.py        |  3 +++
+ 5 files changed, 70 insertions(+)
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B3)
+$ git rm Test.py
+rm 'Test.py'
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B3)
+$ git checkout Azumbrado_B2 -- Readme.txt
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B3)
+$ git add Background.txt
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B3)
+$ git add Readme.txt
+
+User@DESKTOP-64EMC0D MINGW64 ~/Desktop/Azumbrado_IT120_Act1 (Azumbrado_B3)
+$ git commit -m "New insertion in this file"
