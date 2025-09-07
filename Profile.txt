@@ -1,0 +1,7 @@
+First Name: Ricamae
+Middle Name: Cubol
+Last Name: Azumbrado
+Gender: Female
+Age: 21
+Birthday: Agust 30, 2004
+Contacts: 09653801521
